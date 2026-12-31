@@ -1,0 +1,7 @@
+Project Name: Portfolio Website
+Author: Rahul Kumar
+
+🔹 Overview
+
+This project is a personal portfolio website designed to showcase skills, projects, 
+and professional background. It is lightweight, responsive, and easy to customize.

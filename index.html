@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rahul Kumar | Full Stack Developer - Python, Django, React.js</title>
+  <meta name="description" content="Rahul Kumar is a Full Stack Developer with 3+ years of experience building web applications, REST APIs and fintech solutions with Python, Django and React.js." />
+  <meta property="og:title" content="Rahul Kumar | Full Stack Developer" />
+  <meta property="og:description" content="Web applications, REST APIs and fintech solutions with Python, Django, React.js and Docker." />
+  <meta property="og:type" content="website" />
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/r.png" type="image/png" />
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css" />
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+      <div class="sidebar-info">
+        <figure class="avatar-box">
+          <img src="./assets/images/profile/mypic.jpeg" alt="Rahul Kumar" width="80" />
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Rahul Kumar">Rahul Kumar</h1>
+
+          <p class="title">Full Stack Developer</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+      </div>
+
+      <div class="sidebar-info_more">
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+
+              <a href="mailto:rahul28june2024@gmail.com" class="contact-link">rahul28june2024@gmail.com</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+
+              <a href="tel:+919561579087" class="contact-link">+91 95615 79087</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="calendar-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Birthday</p>
+
+              <time datetime="2001-11-05">Nov 05, 2001</time>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+
+              <address>Patiala, Punjab, India</address>
+            </div>
+          </li>
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+          <li class="social-item">
+            <a href="https://github.com/rahul9561" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://x.com/rahul95615" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="X (Twitter)">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://www.linkedin.com/in/rahul-kumar-887093245/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+        <ul class="navbar-list">
+          <li class="navbar-item">
+            <button class="navbar-link active" data-nav-link>About</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Projects</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Blog</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Contact</button>
+          </li>
+        </ul>
+      </nav>
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about active" data-page="about">
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            Hi, I’m Rahul Kumar, a Full Stack Developer with 3+ years of experience building web applications, REST APIs
+            and fintech solutions. I work with Python, Django, Django REST Framework, React.js and SQL databases.
+          </p>
+
+          <p>
+            I also have hands-on experience in Docker-based deployments, Linux VPS administration, Nginx configuration,
+            CI/CD workflows and production troubleshooting. I’m currently expanding my expertise in Generative AI, LLMs,
+            LangChain, LangGraph and local LLM tooling.
+          </p>
+        </section>
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+          <h3 class="h3 service-title">What I'm Doing</h3>
+
+          <ul class="service-list">
+            <li class="service-item">
+              <div class="service-icon-box">
+                <ion-icon name="code-slash-outline" aria-hidden="true"></ion-icon>
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Full Stack Development</h4>
+                <p class="service-item-text">Building web applications with Python, Django and React.js, backed by MySQL and PostgreSQL databases.</p>
+              </div>
+            </li>
+            <li class="service-item">
+              <div class="service-icon-box">
+                <ion-icon name="git-network-outline" aria-hidden="true"></ion-icon>
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">REST APIs &amp; Fintech Integration</h4>
+                <p class="service-item-text">Designing REST APIs with Django REST Framework and integrating financial service providers and external platforms.</p>
+              </div>
+            </li>
+            <li class="service-item">
+              <div class="service-icon-box">
+                <ion-icon name="server-outline" aria-hidden="true"></ion-icon>
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">DevOps &amp; Deployment</h4>
+                <p class="service-item-text">Deploying and managing production apps with Docker, Nginx, SSL and GitHub-based workflows on Linux VPS servers.</p>
+              </div>
+            </li>
+            <li class="service-item">
+              <div class="service-icon-box">
+                <ion-icon name="sparkles-outline" aria-hidden="true"></ion-icon>
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">AI Engineering (Learning)</h4>
+                <p class="service-item-text">Exploring LLM integration and AI-assisted automation in Python with LangChain, LangGraph and Ollama.</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+
+        <!--
+          - clients
+        -->
+
+        <section class="clients">
+          <h3 class="h3 clients-title">Find Me On</h3>
+
+          <ul class="clients-list has-scrollbar">
+            <li class="clients-item">
+              <a href="https://www.upwork.com/">
+                <img src="./assets/images/client/upwork-svgrepo-com.svg" style="width: 100px;" alt="Upwork" />
+              </a>
+            </li>
+            <li class="clients-item">
+              <a href="https://www.fiverr.com/">
+                <img src="./assets/images/client/fiverr-svgrepo-com.svg" style="width: 100px;" alt="Fiverr" />
+              </a>
+            </li>
+            <li class="clients-item">
+              <a href="https://github.com/rahul9561">
+                <img src="./assets/images/client/github-icon-1-logo.svg" style="width: 100px;" alt="GitHub" />
+              </a>
+            </li>
+            <li class="clients-item">
+              <a href="https://www.linkedin.com/in/rahul-kumar-887093245/">
+                <img src="./assets/images/client/linkedin-svgrepo-com.svg" style="width: 110px;" alt="LinkedIn" />
+              </a>
+            </li>
+          </ul>
+        </section>
+
+      </article>
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="resume">
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <a class="form-btn cv-btn" href="./assets/Rahul_Kumar_Full_Stack_Developer_CV.pdf" download>
+          <ion-icon name="download-outline"></ion-icon>
+          <span>Download CV</span>
+        </a>
+
+        <!-- Experience Section -->
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="briefcase-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Experience</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Full Stack Developer — AV Management Pvt. Ltd.</h4>
+              <span>February 2026 — Present</span>
+              <ul class="timeline-points">
+                <li>Develop and maintain fintech applications and backend services using Python, Django, DRF and React.js.</li>
+                <li>Design REST APIs and integrate third-party financial service providers and external platforms.</li>
+                <li>Deploy and manage production applications using Docker and Docker Compose on Linux-based VPS infrastructure.</li>
+                <li>Configure and troubleshoot Nginx reverse proxy, application domains, SSL and server connectivity.</li>
+                <li>Use MySQL for data persistence, Redis for caching and Celery for background task processing.</li>
+                <li>Maintain GitHub-based deployment workflows and application backups, and troubleshoot production issues.</li>
+                <li>Explore LLM integration and AI-assisted automation in Python applications.</li>
+              </ul>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Full Stack Developer — Aryan Tech World</h4>
+              <span>January 2025 — February 2026</span>
+              <ul class="timeline-points">
+                <li>Developed full stack web application features using Python, Django and React.js.</li>
+                <li>Built and integrated REST APIs, connecting frontend interfaces with backend services.</li>
+                <li>Built database-backed features, and debugged and maintained applications.</li>
+                <li>Contributed to testing, deployment and delivery of web application functionality.</li>
+              </ul>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Full Stack Developer — AKS Globaltech</h4>
+              <span>September 2023 — December 2024</span>
+              <ul class="timeline-points">
+                <li>Developed web application features and REST API integrations using Python, Django and React.js.</li>
+                <li>Built responsive frontend components backed by relational databases.</li>
+                <li>Supported debugging, testing and deployment.</li>
+              </ul>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Education Section -->
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Bachelor of Computer Applications (BCA)</h4>
+              <span>2023</span>
+              <p class="timeline-text">Dr. C. V. Raman University</p>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skill">
+          <h3 class="h3 skills-title">Technical Skills</h3>
+
+          <ul class="skills-list content-card">
+            <li class="skills-item">
+              <h4 class="h5 skills-group-title">Programming</h4>
+              <ul class="skill-tags">
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>SQL</li>
+              </ul>
+            </li>
+            <li class="skills-item">
+              <h4 class="h5 skills-group-title">Backend</h4>
+              <ul class="skill-tags">
+                <li>Django</li>
+                <li>Django REST Framework (DRF)</li>
+                <li>REST API Development</li>
+                <li>Celery</li>
+              </ul>
+            </li>
+            <li class="skills-item">
+              <h4 class="h5 skills-group-title">Frontend</h4>
+              <ul class="skill-tags">
+                <li>React.js</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+              </ul>
+            </li>
+            <li class="skills-item">
+              <h4 class="h5 skills-group-title">Databases &amp; Caching</h4>
+              <ul class="skill-tags">
+                <li>MySQL</li>
+                <li>PostgreSQL</li>
+                <li>Redis</li>
+              </ul>
+            </li>
+            <li class="skills-item">
+              <h4 class="h5 skills-group-title">DevOps &amp; Infrastructure</h4>
+              <ul class="skill-tags">
+                <li>Docker</li>
+                <li>Docker Compose</li>
+                <li>Linux (Ubuntu)</li>
+                <li>Nginx</li>
+                <li>CI/CD</li>
+                <li>AWS</li>
+                <li>VPS Administration (Hostinger)</li>
+              </ul>
+            </li>
+            <li class="skills-item">
+              <h4 class="h5 skills-group-title">Deployment &amp; Operations</h4>
+              <ul class="skill-tags">
+                <li>Production Deployment</li>
+                <li>Reverse Proxy</li>
+                <li>Domain &amp; SSL Configuration</li>
+                <li>Container Management</li>
+                <li>Database Backup &amp; Restore</li>
+                <li>Monitoring and Troubleshooting</li>
+              </ul>
+            </li>
+            <li class="skills-item">
+              <h4 class="h5 skills-group-title">Tools</h4>
+              <ul class="skill-tags">
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>GitHub Actions</li>
+                <li>SSH</li>
+              </ul>
+            </li>
+            <li class="skills-item">
+              <h4 class="h5 skills-group-title">AI &amp; Generative AI (Learning)</h4>
+              <ul class="skill-tags">
+                <li>LLMs</li>
+                <li>LangChain</li>
+                <li>LangGraph</li>
+                <li>Ollama</li>
+                <li>Llama 3.2</li>
+                <li>AI Agents</li>
+                <li>Prompt Engineering</li>
+              </ul>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+
+      <!-- #Projects -->
+      <article class="projects-page" data-page="projects">
+        <header>
+          <h2 class="h2 article-title">Projects</h2>
+        </header>
+
+        <section class="projects">
+          <!-- Filter List -->
+          <ul class="filter-list">
+            <li class="filter-item">
+              <button class="active" data-filter-btn>All</button>
+            </li>
+            <li class="filter-item">
+              <button data-filter-btn>Fintech</button>
+            </li>
+            <li class="filter-item">
+              <button data-filter-btn>Web Development</button>
+            </li>
+            <li class="filter-item">
+              <button data-filter-btn>Data Science</button>
+            </li>
+            <li class="filter-item">
+              <button data-filter-btn>AI &amp; Machine Learning</button>
+            </li>
+            <li class="filter-item">
+              <button data-filter-btn>Blockchain</button>
+            </li>
+          </ul>
+
+          <!-- Dropdown -->
+          <div class="filter-select-box">
+            <button class="filter-select" data-select>
+              <div class="select-value" data-selecct-value>
+                Select category
+              </div>
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+            </button>
+
+            <ul class="select-list">
+              <li class="select-item"><button data-select-item>All</button></li>
+              <li class="select-item"><button data-select-item>Fintech</button></li>
+              <li class="select-item"><button data-select-item>Web Development</button></li>
+              <li class="select-item"><button data-select-item>Data Science</button></li>
+              <li class="select-item"><button data-select-item>AI &amp; Machine Learning</button></li>
+              <li class="select-item"><button data-select-item>Blockchain</button></li>
+            </ul>
+          </div>
+
+          <!-- Project List -->
+          <ul class="project-list">
+            <!-- Fintech -->
+            <li class="project-item active" data-filter-item data-category="fintech">
+              <div class="project-card">
+                <div class="icon-box"><ion-icon name="people-outline"></ion-icon></div>
+                <h3 class="project-title">Fintech Agent Management Portal</h3>
+                <p class="project-category">Fintech</p>
+                <ul class="project-points">
+                  <li>Built agent and administrator management with role-based access, plus wallet, transaction and reporting workflows.</li>
+                  <li>Developed REST APIs and integrated frontend components with backend services.</li>
+                </ul>
+                <ul class="skill-tags">
+                  <li>Python</li>
+                  <li>Django</li>
+                  <li>DRF</li>
+                  <li>React.js</li>
+                  <li>MySQL</li>
+                  <li>Docker</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="fintech">
+              <div class="project-card">
+                <div class="icon-box"><ion-icon name="logo-whatsapp"></ion-icon></div>
+                <h3 class="project-title">CIBIL &amp; Credit Bureau WhatsApp Platform</h3>
+                <p class="project-category">Fintech</p>
+                <ul class="project-points">
+                  <li>Integrated credit bureau services and implemented OTP and payment workflows for WhatsApp report requests.</li>
+                  <li>Contributed to automated report processing, delivery and status management.</li>
+                </ul>
+                <ul class="skill-tags">
+                  <li>Python</li>
+                  <li>Django</li>
+                  <li>WhatsApp Cloud API</li>
+                  <li>MySQL</li>
+                  <li>Redis</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="fintech">
+              <div class="project-card">
+                <div class="icon-box"><ion-icon name="git-network-outline"></ion-icon></div>
+                <h3 class="project-title">Multi-Bureau API Reseller Platform</h3>
+                <p class="project-category">Fintech</p>
+                <ul class="project-points">
+                  <li>Integrated multiple credit bureau API providers with fallback handling, response caching and consistent responses.</li>
+                  <li>Implemented service pricing, wallet deduction, transaction tracking and request logging.</li>
+                </ul>
+                <ul class="skill-tags">
+                  <li>Python</li>
+                  <li>Django REST Framework</li>
+                  <li>MySQL</li>
+                  <li>Redis</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="fintech">
+              <div class="project-card">
+                <div class="icon-box"><ion-icon name="document-text-outline"></ion-icon></div>
+                <h3 class="project-title">Financial Document Analysis Platform</h3>
+                <p class="project-category">Fintech</p>
+                <ul class="project-points">
+                  <li>Integrated income tax return (ITR) and bank statement analysis engines into backend workflows.</li>
+                </ul>
+                <ul class="skill-tags">
+                  <li>Python</li>
+                  <li>Django</li>
+                </ul>
+              </div>
+            </li>
+
+            <!-- Web Development -->
+            <li class="project-item active" data-filter-item data-category="web development">
+              <a href="https://www.sbtc.one" target="_blank" rel="noopener noreferrer">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/sbtc.png" alt="SBTC" loading="lazy" />
+                </figure>
+                <h3 class="project-title">SBTC Website</h3>
+                <p class="project-category">Web Development</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="web development">
+              <a href="https://pureaquaservices.com/" target="_blank" rel="noopener noreferrer">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/pureaquaservices.png" alt="Pure Aqua" loading="lazy" />
+                </figure>
+                <h3 class="project-title">Pure Aqua Services</h3>
+                <p class="project-category">Web Development</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="web development">
+              <a href="https://amgroup.org.in/" target="_blank" rel="noopener noreferrer">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/amgroup.png" alt="AM Loan Seva" loading="lazy" />
+                </figure>
+                <h3 class="project-title">AM Loan Seva</h3>
+                <p class="project-category">Web Development</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="web development">
+              <a href="https://www.aksglobaltech.com/" target="_blank" rel="noopener noreferrer">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/aksglobaltech.png" alt="AKS Global Tech" loading="lazy" />
+                </figure>
+                <h3 class="project-title">AKS Global Tech</h3>
+                <p class="project-category">Web Development</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="web development">
+              <a href="https://zippygro.com/" target="_blank" rel="noopener noreferrer">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/zippy.png" alt="E-commerce Store" loading="lazy" />
+                </figure>
+                <h3 class="project-title">E-commerce Store</h3>
+                <p class="project-category">Web Development</p>
+              </a>
+            </li>
+              <!-- ERP -->
+            <li class="project-item active" data-filter-item data-category="web development">
+              <a>
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/erp.png" alt="ERP System" loading="lazy" />
+                </figure>
+                <h3 class="project-title">ERP System for B2B Export-Import</h3>
+                <p class="project-category">Web Development</p>
+              </a>
+            </li>
+
+              <!-- ai &amp; machine learning -->
+            <li class="project-item active" data-filter-item data-category="ai &amp; machine learning">
+              <a href="https://github.com/rahul9561/churn-prediction" target="_blank" rel="noopener noreferrer">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/churn_dashboard.png" alt="Churn Prediction System" loading="lazy" />
+                </figure>
+                <h3 class="project-title">Churn Prediction</h3>
+                <p class="project-category">AI &amp; Machine Learning</p>
+              </a>
+            </li>
+
+            <!-- AI &amp; Machine Learning -->
+            <li class="project-item active" data-filter-item data-category="ai &amp; machine learning">
+              <a href="https://github.com/rahul9561/AI-Chatbot-Builder-for-Websites" target="_blank" rel="noopener noreferrer">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/chatapp.png" alt="Chat App" loading="lazy" />
+                </figure>
+                <h3 class="project-title">AI Chatbot Builder for Websites</h3>
+                <p class="project-category">AI &amp; Machine Learning</p>
+              </a>
+            </li>
+
+          
+
+             <!-- Data Science -->
+            <li class="project-item active" data-filter-item data-category="data science">
+              <a href="https://github.com/rahul9561/Job-Matching-Platform" target="_blank" rel="noopener noreferrer">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/jmp.png" alt="Job Matching Platform" loading="lazy" />
+                </figure>
+                <h3 class="project-title">Job Matching Platform</h3>
+                <p class="project-category">Data Science</p>
+              </a>
+            </li>
+
+            <!-- Blockchain -->
+            <li class="project-item active" data-filter-item data-category="blockchain">
+              <a>
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/mlm.png" alt="MLM Blockchain System" loading="lazy" />
+                </figure>
+                <h3 class="project-title">MLM Blockchain System</h3>
+                <p class="project-category">Blockchain</p>
+              </a>
+            </li>
+
+          
+          </ul>
+        </section>
+      </article>
+
+
+      <!--
+        - #BLOG
+      -->
+
+      <!-- BLOG SECTION -->
+      <article class="blog" data-page="blog">
+        <header>
+          <h2 class="h2 article-title">My Blogs</h2>
+        </header>
+
+        <section class="blog-posts">
+          <ul class="blog-posts-list">
+
+            <!-- Blog Item 1 -->
+            <li class="blog-post-item">
+              <a href="https://github.com/rahul9561/ZippyGro" target="_blank" rel="noopener noreferrer">
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/Djangoandreactjs.webp" alt="Building Full Stack Apps with Django &amp; React"
+                    loading="lazy" />
+                </figure>
+
+                <div class="blog-content">
+                  <div class="blog-meta">
+                    <p class="blog-category">Full Stack</p>
+                    <span class="dot"></span>
+                    <time datetime="2025-08-20">Aug 20, 2025</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">
+                    Building Full Stack Apps with Django &amp; React
+                  </h3>
+
+                  <p class="blog-text">
+                    Learn how to connect Django REST API with React frontend to build
+                    scalable full stack applications.
+                  </p>
+                </div>
+              </a>
+            </li>
+
+            <!-- Blog Item 2 -->
+            <li class="blog-post-item">
+              <a href="https://github.com/rahul9561/DSA-Roadmap-for-beginner-to-adv" target="_blank" rel="noopener noreferrer">
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/python-dsa.jpg" alt="Mastering Data Structures in Python" loading="lazy" />
+                </figure>
+
+                <div class="blog-content">
+                  <div class="blog-meta">
+                    <p class="blog-category">Data Structures</p>
+                    <span class="dot"></span>
+                    <time datetime="2025-08-15">Aug 15, 2025</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">
+                    Mastering Data Structures in Python
+                  </h3>
+
+                  <p class="blog-text">
+                    A step-by-step guide to mastering arrays, stacks, queues, and trees
+                    using Python with real examples.
+                  </p>
+                </div>
+              </a>
+            </li>
+
+            <!-- Blog Item 3 -->
+            <li class="blog-post-item">
+              <a>
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/ml-leaning.jpg" alt="Introduction to Machine Learning" loading="lazy" />
+                </figure>
+
+                <div class="blog-content">
+                  <div class="blog-meta">
+                    <p class="blog-category">Machine Learning</p>
+                    <span class="dot"></span>
+                    <time datetime="2025-08-10">Aug 10, 2025</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">
+                    Introduction to Machine Learning
+                  </h3>
+
+                  <p class="blog-text">
+                    A beginner’s guide to Machine Learning concepts: supervised vs
+                    unsupervised learning, model training, and real-world applications.
+                  </p>
+                </div>
+              </a>
+            </li>
+
+
+            <!-- Blog Item 4 -->
+            <li class="blog-post-item">
+              <a href="https://github.com/rahul9561/java-backend-system-design" target="_blank" rel="noopener noreferrer">
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/java_design.jpg" alt="Getting Started with Java Backend System Design"
+                    loading="lazy" />
+                </figure>
+
+                <div class="blog-content">
+                  <div class="blog-meta">
+                    <p class="blog-category">Java Development</p>
+                    <span class="dot"></span>
+                    <time datetime="2025-08-10">Aug 10, 2025</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">
+                    Getting Started with Java Backend System Design
+                  </h3>
+
+                  <p class="blog-text">
+                    Learn the fundamentals of backend system design using Java — covering
+                    scalability, database management, APIs, microservices, and best
+                    practices for building high-performance enterprise applications.
+                  </p>
+                </div>
+              </a>
+            </li>
+
+
+          </ul>
+        </section>
+      </article>
+
+
+      <!--
+        - #CONTACT
+      -->
+
+      <article class="contact" data-page="contact">
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+
+        <section class="mapbox" data-mapbox>
+          <figure>
+            <iframe
+              src="https://www.google.com/maps?q=Patiala,Punjab,India&amp;output=embed" title="Map of Patiala, Punjab, India"
+              width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </figure>
+        </section>
+
+        <!-- Load EmailJS SDK -->
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script>
+        <script type="text/javascript">
+          (function () {
+            emailjs.init("S6DnS0kpClIhdY90g"); // Replace with your EmailJS public key
+          })();
+        </script>
+
+        <section class="contact-form">
+          <h3 class="h3 form-title">Contact Form</h3>
+
+          <form id="contact-form" class="form" data-form>
+            <div class="input-wrapper">
+              <input type="text" name="fullname" class="form-input" placeholder="Full name" aria-label="Full name" required data-form-input />
+
+              <input type="email" name="email" class="form-input" placeholder="Email address" aria-label="Email address" required
+                data-form-input />
+            </div>
+
+            <textarea name="message" class="form-input" placeholder="Your Message" aria-label="Your Message" required data-form-input></textarea>
+
+            <button class="form-btn" type="submit" data-form-btn>
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Send Message</span>
+            </button>
+          </form>
+        </section>
+
+        <script>
+          document.getElementById("contact-form").addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const form = this;
+            const button = form.querySelector("[data-form-btn]");
+            button.disabled = true;
+
+            emailjs.sendForm("service_hecl4xs", "template_1jpqlbh", form)
+              .then(function () {
+                form.reset();
+                alert("Message sent successfully ✅");
+              }, function (error) {
+                console.error("EmailJS error:", error);
+                alert("Failed to send message ❌. Please email me at rahul28june2024@gmail.com");
+              })
+              .finally(function () {
+                button.disabled = false;
+              });
+          });
+        </script>
+
+      </article>
+    </div>
+  </main>
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>
